@@ -1,0 +1,14 @@
+{
+  "name": "shopbd-backend",
+  "version": "1.0.0",
+  "description": "ShopBD e-commerce backend \u2014 zero-dependency Node.js API",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
