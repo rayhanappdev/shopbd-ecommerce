@@ -1,0 +1,16 @@
+{
+  "name": "shopbd-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopBD \u2014 Full-stack e-commerce platform for Bangladesh with admin dashboard | Node.js + vanilla JS",
+  "author": "Md Rabbi Rayhan",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "test": "node --test backend/tests/*.test.js"
+  }
+}
