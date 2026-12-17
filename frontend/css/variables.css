@@ -1,0 +1,10 @@
+:root{
+--primary:#059669;--primary-dark:#047857;--primary-light:#d1fae5;--teal:#0d9488;--accent:#f59e0b;--accent-dark:#d97706;
+--danger:#dc2626;--success:#059669;--warning:#d97706;--info:#0284c7;
+--radius:14px;--radius-sm:9px;--radius-lg:20px;
+--shadow:0 4px 24px rgba(6,60,45,.10);--shadow-lg:0 18px 50px rgba(6,60,45,.18);
+--font:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+--maxw:1240px;--header-h:68px;--transition:.22s ease;
+--grad-hero:linear-gradient(120deg,#064e3b 0%,#059669 55%,#0d9488 100%);
+--grad-btn:linear-gradient(120deg,#059669,#0d9488);
+}
